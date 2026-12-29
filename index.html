@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Maquette Mick Mano SARL</title>
+<meta name="claude:search" content="Maquette de site web pour une société d'import-export entre l'Asie et le Bénin. On y voit l'accueil avec un porte-conteneurs dessiné sur une route maritime, les services, l'import de véhicules, un assistant de devis en trois étapes, un configurateur de véhicule, un comparatif et un suivi d'envoi animé de démonstration. Fond bleu nuit, blanc et orange conteneur, à la manière des sites de transitaires et de sourcing en Chine.">
+<meta property="og:title" content="Mick Mano SARL : proposition de site web">
+<meta property="og:description" content="Maquette du site d'import-export Asie vers Bénin : devis en trois étapes, import de véhicules, suivi d'envoi en ligne.">
+<meta property="og:image" content="https://samed6.github.io/Mano/apercu.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://samed6.github.io/Mano/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--n9:#04102A;--n8:#071A3A;--n7:#0B2552;--n6:#133472;--sea:#1B4D99;--or:#F0582B;--or2:#FF7A4D;--w:#fff;--mut:#B9C7DE;--ink:#0A1630;--ink2:#46536B;--line:#DCE3EE;--soft:#EEF3FA}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;color-scheme:light;background:var(--w);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;font-stretch:80%;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,4.4vw,50px);font-weight:800}
+h3{font-size:22px;font-weight:700}
+a{color:inherit}
+img,svg{max-width:100%}
+button,input,select,textarea{font:inherit}
+:focus-visible{outline:3px solid var(--or2);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+.band{padding:clamp(56px,8vw,104px) 0}
+.dark{background:var(--n8);color:var(--w)}
+.dark p{color:var(--mut)}
+.lead{font-size:18px;max-width:62ch}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;border:0;font-weight:600;text-decoration:none;cursor:pointer}
+.btn.o{background:var(--or);color:#fff}
+.btn.o:hover{background:var(--or2)}
+.btn.g{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px rgba(255,255,255,.35)}
+.btn.l{background:var(--n8);color:#fff}
+.btn svg{width:20px;height:20px}
+.ph{border:2px dashed #F0A58C;background:#FFF5F1;color:#9A3412;border-radius:14px;padding:14px 16px;font-size:14px}
+.dark .ph{background:rgba(240,88,43,.08);border-color:rgba(240,88,43,.55);color:#FFC2AD}
+
+/* bandeau maquette */
+.mock{background:var(--or);color:#fff;font-size:14px;text-align:center;padding:8px 16px}
+
+/* nav */
+header{position:sticky;top:0;z-index:20;background:rgba(7,26,58,.94);backdrop-filter:blur(8px);color:#fff}
+header .wrap{display:flex;align-items:center;gap:20px;height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.brand img{width:40px;height:40px}
+.brand b{font-family:Archivo,sans-serif;font-stretch:75%;font-weight:800;font-size:21px;letter-spacing:.02em;line-height:1}
+.brand small{display:block;font-size:12px;color:var(--mut);font-weight:500;margin-top:3px}
+nav{display:flex;gap:22px;font-weight:500;font-size:15px}
+nav a{text-decoration:none;opacity:.85}
+nav a:hover{opacity:1;color:var(--or2)}
+#menu{display:none;background:none;border:0;color:#fff;width:44px;height:44px;cursor:pointer}
+@media(max-width:960px){nav{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;gap:0;background:var(--n8);padding:8px 16px 16px}nav.open{display:flex}nav a{padding:12px 4px;border-bottom:1px solid rgba(255,255,255,.08)}#menu{display:block}header .btn{display:none}}
+
+/* hero */
+.hero{background:radial-gradient(120% 90% at 80% 30%,#123a7d 0%,var(--n8) 55%,var(--n9) 100%);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center;padding-top:clamp(40px,6vw,80px);padding-bottom:150px}
+.hero h1{font-size:clamp(42px,6.2vw,80px);font-weight:900;font-stretch:72%;letter-spacing:-.01em}
+.hero h1 span{display:block;font-weight:400;font-stretch:90%;font-size:.62em;color:var(--mut);margin-bottom:10px}
+.hero p{color:var(--mut);font-size:18px;max-width:46ch;margin:22px 0 28px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.pill{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.08);border-radius:999px;padding:6px 14px;font-size:14px;color:#DCE6F7;margin-bottom:22px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--or);box-shadow:0 0 0 4px rgba(240,88,43,.25)}
+.scene{position:relative;aspect-ratio:1/1;width:100%}
+.scene svg{width:100%;height:100%;display:block}
+.ship{offset-path:path("M 70 430 C 170 300, 330 330, 420 220 S 560 90, 640 70");offset-rotate:auto 180deg;animation:sail 16s linear -5s infinite}
+@keyframes sail{from{offset-distance:90%}to{offset-distance:8%}}
+.track{position:absolute;left:4%;bottom:6%;width:min(300px,62%);background:#fff;color:var(--ink);border-radius:18px;padding:16px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.track small{color:var(--ink2);font-size:13px}
+.track b{display:block;font-size:16px;margin:2px 0 10px}
+.bar{height:8px;border-radius:9px;background:var(--soft);overflow:hidden}
+.bar i{display:block;height:100%;width:62%;background:linear-gradient(90deg,var(--sea),var(--or))}
+.track .st{display:flex;justify-content:space-between;font-size:12.5px;color:var(--ink2);margin-top:8px}
+.track em{position:absolute;top:12px;right:14px;font-style:normal;font-size:12px;background:var(--soft);padding:2px 8px;border-radius:9px;color:var(--ink2)}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-bottom:170px}.scene{max-width:560px;margin:0 auto}}
+@media(prefers-reduced-motion:reduce){.ship{animation:none;offset-distance:45%}html{scroll-behavior:auto}}
+
+/* panneau d'action */
+.panel{position:relative;z-index:5;margin-top:-110px}
+.card{background:#fff;color:var(--ink);border-radius:24px;box-shadow:0 30px 70px rgba(7,26,58,.22);padding:10px}
+.tabs{display:flex;gap:6px;background:var(--soft);border-radius:18px;padding:6px;overflow-x:auto}
+.tabs button{flex:1 0 auto;min-height:48px;border:0;background:transparent;border-radius:13px;font-weight:600;color:var(--ink2);cursor:pointer;padding:0 16px;display:flex;align-items:center;gap:8px;justify-content:center}
+.tabs button svg{width:20px;height:20px}
+.tabs .sm{display:none}
+@media(max-width:600px){.tabs{overflow:visible}.tabs button{flex:1 1 0;flex-direction:column;gap:2px;padding:6px 4px;min-height:58px;font-size:14px}.tabs .lg{display:none}.tabs .sm{display:inline}}
+.tabs button[aria-selected=true]{background:#fff;color:var(--ink);box-shadow:0 4px 14px rgba(7,26,58,.1)}
+.pane{display:none;padding:22px 18px 18px}
+.pane.on{display:block}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:14px;align-items:end}
+label{display:block;font-size:14px;font-weight:600;color:var(--ink2);margin-bottom:6px}
+input,select,textarea{width:100%;min-height:48px;border:1.5px solid var(--line);border-radius:12px;padding:10px 14px;font-size:16px;background:#fff;color:var(--ink)}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--sea);outline:none;box-shadow:0 0 0 3px rgba(27,77,153,.18)}
+.pane .btn{width:100%;justify-content:center}
+.hint{font-size:14px;color:var(--ink2);margin:12px 2px 0}
+
+/* services */
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 40px;align-items:end;margin-bottom:40px}
+.head p{max-width:52ch;margin:0;color:var(--ink2)}
+.dark .head p{color:var(--mut)}
+.svc{display:grid;grid-template-columns:minmax(0,1.15fr) repeat(2,minmax(0,1fr));gap:18px}
+@media(max-width:900px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.s.big{grid-column:1/-1;grid-row:auto}}
+@media(max-width:560px){.svc{grid-template-columns:minmax(0,1fr)}}
+.s{border-radius:22px;padding:26px;background:var(--soft);display:flex;flex-direction:column;gap:12px}
+.s.big{background:var(--n8);color:#fff;grid-row:span 2;justify-content:space-between}
+.s.big p{color:var(--mut)}
+.s p{margin:0;color:var(--ink2)}
+.ic{width:52px;height:52px;border-radius:15px;background:#fff;display:grid;place-items:center;color:var(--sea)}
+.s.big .ic{background:var(--or);color:#fff}
+.ic svg{width:28px;height:28px}
+.drop{border:2px dashed rgba(255,255,255,.3);border-radius:16px;padding:18px;display:flex;gap:14px;align-items:center;font-size:15px}
+.drop svg{flex:none;width:36px;height:36px;color:var(--or2)}
+
+/* étapes */
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;position:relative;margin-top:20px}
+.steps:before{content:"";position:absolute;left:8%;right:8%;top:34px;border-top:2px dashed rgba(255,255,255,.3)}
+.st5{position:relative;text-align:center}
+.st5 .dot{width:68px;height:68px;margin:0 auto 16px;border-radius:50%;background:var(--n7);border:2px solid rgba(255,255,255,.18);display:grid;place-items:center;color:#fff}
+.st5:nth-child(3) .dot{background:var(--or);border-color:var(--or)}
+.st5 .dot svg{width:30px;height:30px}
+.st5 h3{font-size:19px;margin-bottom:6px}
+.st5 p{font-size:15px;margin:0}
+.st5 small{display:inline-block;margin-top:10px;font-size:13px;color:#FFC2AD}
+@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr)}.steps:before{left:33px;right:auto;top:20px;bottom:20px;border-top:0;border-left:2px dashed rgba(255,255,255,.3)}.st5{display:grid;grid-template-columns:68px minmax(0,1fr);gap:0 18px;text-align:left}.st5 .dot{grid-row:span 3;margin:0}}
+
+/* véhicules */
+.veh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:stretch}
+.carz{background:linear-gradient(180deg,#0B2552,#133472);border-radius:28px;padding:70px 28px;position:relative;overflow:hidden;color:#fff;display:flex;align-items:center}
+.carz svg{width:100%;display:block}
+.tag{position:absolute;background:#fff;color:var(--ink);font-size:13px;font-weight:600;border-radius:999px;padding:6px 12px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.vform{background:var(--soft);border-radius:22px;padding:22px;margin-top:24px}
+.vform .row{grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr))}
+@media(max-width:900px){.veh{grid-template-columns:minmax(0,1fr)}}
+
+/* arrivages */
+.arr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:14px}
+.p{border-radius:18px;background:#fff;border:1.5px solid var(--line);overflow:hidden}
+.p .img{aspect-ratio:4/3;background:repeating-linear-gradient(135deg,#F4F7FB 0 14px,#EAF0F8 14px 28px);display:grid;place-items:center;color:var(--ink2);font-size:14px;text-align:center;padding:10px}
+.p .img svg{width:44px;height:44px;color:var(--sea);display:block;margin:0 auto 6px}
+.p div+div{padding:14px 16px}
+.p b{display:block}
+.p span{font-size:14px;color:var(--ink2)}
+
+/* suivi */
+.trk{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:start}
+.tf{display:flex;gap:10px;margin:22px 0 10px;flex-wrap:wrap}
+.tf input{flex:1 1 220px;background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.25);color:#fff}
+.tf input::placeholder{color:#8FA3C4}
+.tl{background:#fff;color:var(--ink);border-radius:24px;padding:24px}
+.tl header{all:unset;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:18px}
+.tl header b{font-size:18px}
+.badge{font-size:13px;font-weight:600;background:#E7F0FF;color:var(--sea);padding:4px 10px;border-radius:999px}
+.ev{display:grid;grid-template-columns:28px minmax(0,1fr);gap:4px 14px;position:relative;padding-bottom:18px}
+.ev:before{content:"";position:absolute;left:13px;top:26px;bottom:0;border-left:2px solid var(--line)}
+.ev:last-child:before{display:none}
+.ev i{width:28px;height:28px;border-radius:50%;background:var(--line);display:grid;place-items:center}
+.ev.ok i{background:var(--sea)}
+.ev.now i{background:var(--or);box-shadow:0 0 0 6px rgba(240,88,43,.18)}
+.ev i svg{width:16px;height:16px;color:#fff}
+.ev b{font-size:16px}
+.ev span{grid-column:2;font-size:14px;color:var(--ink2)}
+.ev.todo b{color:#8A96AB}
+@media(max-width:900px){.trk{grid-template-columns:minmax(0,1fr)}}
+
+/* à propos */
+.duo{display:grid;grid-template-columns:minmax(0,1fr) 120px minmax(0,1fr);align-items:center;gap:10px;margin:36px 0}
+.city{border-radius:22px;padding:26px;background:var(--soft)}
+.city.hk{background:var(--n8);color:#fff}
+.city.hk p{color:var(--mut)}
+.city small{font-weight:600;color:var(--or)}
+.city h3{font-size:30px;margin:6px 0 8px}
+.city p{margin:0 0 14px;color:var(--ink2)}
+.link{height:2px;border-top:2px dashed var(--sea);position:relative}
+.link svg{position:absolute;left:50%;top:50%;width:34px;height:34px;transform:translate(-50%,-55%);color:var(--or)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:14px}
+.mission{font-family:Archivo,sans-serif;font-stretch:85%;font-size:clamp(24px,2.8vw,34px);line-height:1.2;font-weight:600;max-width:34ch}
+.mission em{font-style:normal;color:var(--or)}
+@media(max-width:800px){.duo{grid-template-columns:minmax(0,1fr)}.link{height:50px;width:0;margin:0 auto;border-top:0;border-left:2px dashed var(--sea)}.link svg{left:0;transform:translate(-50%,-50%) rotate(90deg)}}
+
+/* avis + faq */
+.rev{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:14px}
+.rev .ph{min-height:140px;display:flex;flex-direction:column;justify-content:space-between}
+details{border-bottom:1.5px solid var(--line);padding:6px 0}
+summary{cursor:pointer;font-weight:600;font-size:18px;min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:16px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:26px;color:var(--or);font-weight:400}
+details[open] summary:after{content:"−"}
+details p{margin:0 0 14px;color:var(--ink2);max-width:70ch}
+.two{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
+
+/* devis */
+.quote{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:44px;align-items:start}
+.qf{background:#fff;color:var(--ink);border-radius:26px;padding:clamp(20px,3vw,34px);display:grid;gap:16px}
+.qf .row{grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr))}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{margin:0;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);font-weight:500;color:var(--ink);cursor:pointer}
+.chips input{width:18px;min-height:18px;height:18px;accent-color:var(--or);margin:0}
+.chips label:has(input:checked){border-color:var(--or);background:#FFF2EC}
+.file{border:2px dashed var(--line);border-radius:14px;padding:16px;display:flex;gap:12px;align-items:center;color:var(--ink2);font-size:15px}
+.file input{min-height:auto;border:0;padding:0}
+.sent{display:none;background:#E9F7EF;color:#14532D;border-radius:14px;padding:14px 16px;font-size:15px}
+.sent.on{display:block}
+.contact{display:grid;gap:12px;margin-top:26px}
+.contact div{display:flex;gap:14px;align-items:center}
+.contact svg{width:24px;height:24px;color:var(--or2);flex:none}
+@media(max-width:900px){.quote{grid-template-columns:minmax(0,1fr)}}
+
+footer{background:var(--n9);color:var(--mut);padding:48px 0 90px;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;align-items:center}
+footer .brand{color:#fff;margin:0}
+.wa{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.3);color:#fff}
+.wa svg{width:32px;height:32px}
+
+/* ---- v2 : animations et interactions ---- */
+[hidden]{display:none!important}
+@media(max-width:900px){.carz{position:sticky;top:72px;z-index:3;padding:34px 18px;border-radius:0 0 28px 28px;margin-inline:calc(-1*max(5vw,16px));box-shadow:0 18px 40px rgba(7,26,58,.35)}.carz .tag{font-size:12px;padding:5px 10px}}
+
+#sp{position:fixed;top:0;left:0;height:3px;width:0;background:var(--or);z-index:40}
+header{transition:box-shadow .3s,background .3s}
+header.sc{box-shadow:0 10px 30px rgba(0,0,0,.25);background:rgba(4,16,42,.97)}
+.rot{font-family:Archivo,sans-serif;font-stretch:85%;font-size:clamp(22px,2.6vw,30px);font-weight:600;color:#fff;margin-top:18px;display:flex;flex-wrap:wrap;gap:0 10px;align-items:baseline}
+.words{display:inline-grid;height:1.25em;overflow:hidden;vertical-align:bottom}
+.words b{grid-area:1/1;color:var(--or2);font-weight:800;animation:wd 10s infinite;opacity:0}
+.words b:nth-child(2){animation-delay:2.5s}.words b:nth-child(3){animation-delay:5s}.words b:nth-child(4){animation-delay:7.5s}
+@keyframes wd{0%{opacity:0;transform:translateY(80%)}4%,22%{opacity:1;transform:none}26%,100%{opacity:0;transform:translateY(-80%)}}
+.waves{animation:wv 6s linear infinite}
+@keyframes wv{to{transform:translateX(46px)}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pl 2.2s ease-out infinite}
+@keyframes pl{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.2);opacity:0}}
+.bar i{animation:fill 3.2s cubic-bezier(.4,0,.2,1) both}
+@keyframes fill{from{width:8%}to{width:62%}}
+.marq{background:var(--n9);color:#fff;overflow:hidden;padding:18px 0;margin-top:56px;border-block:1px solid rgba(255,255,255,.06)}
+.marq div{display:flex;gap:40px;width:max-content;animation:mq 34s linear infinite}
+.marq span{display:inline-flex;align-items:center;gap:12px;font-family:Archivo,sans-serif;font-stretch:85%;font-weight:700;font-size:22px;white-space:nowrap}
+.marq svg{width:26px;height:26px;color:var(--or2)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.s{transition:transform .25s,box-shadow .25s}
+.s:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(7,26,58,.12)}
+.rv{opacity:0;transform:translateY(28px)}
+.rv.in{opacity:1;transform:none;transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+/* étapes avec progression */
+.steps{--p:0}
+.prog{position:absolute;left:8%;right:8%;top:33px;height:4px;border-radius:4px;background:transparent;z-index:0}
+.prog i{position:absolute;left:0;top:0;height:100%;width:calc(var(--p)*100%);background:var(--or);border-radius:4px}
+.prog b{position:absolute;top:50%;left:calc(var(--p)*100%);width:38px;height:38px;margin:-19px 0 0 -19px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 6px 16px rgba(0,0,0,.35)}
+.prog b svg{width:22px;height:22px;color:var(--or)}
+.st5{z-index:1}
+.st5 .dot{transition:background .4s,border-color .4s,transform .4s}
+.st5.on .dot{background:var(--or);border-color:var(--or);transform:scale(1.06)}
+@media(max-width:860px){.prog{left:32px;right:auto;top:20px;bottom:20px;width:4px;height:auto}.prog i{width:100%;height:calc(var(--p)*100%)}.prog b{left:50%;top:calc(var(--p)*100%)}}
+/* comparatif */
+.cmp{display:grid;gap:20px}
+.sw{display:inline-flex;background:var(--soft);border-radius:999px;padding:6px;gap:6px}
+.sw button{border:0;min-height:48px;padding:0 22px;border-radius:999px;background:transparent;font-weight:700;color:var(--ink2);cursor:pointer}
+.sw button[aria-pressed=true]{background:var(--n8);color:#fff}
+.sw button[aria-pressed=true].me{background:var(--or)}
+.cl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:14px}
+.ci{border-radius:20px;padding:22px;background:var(--soft);display:flex;gap:14px;align-items:flex-start;transition:background .35s,color .35s}
+.ci i{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:#fff;color:#C2410C;font-style:normal;font-weight:800;font-size:20px;transition:all .35s}
+.ci p{margin:0}.ci b{display:block;margin-bottom:4px}
+.ci .y{display:none}
+.cmp[data-m=me] .ci{background:var(--n8);color:#fff}
+.cmp[data-m=me] .ci p{color:var(--mut)}
+.cmp[data-m=me] .ci i{background:var(--or);color:#fff}
+.cmp[data-m=me] .ci .n{display:none}.cmp[data-m=me] .ci .y{display:block}
+/* voiture */
+.carz svg .body{fill:var(--car,#E9EEF6);transition:fill .5s}
+.carz svg .vt{display:none}.carz[data-t=berline] .v1,.carz[data-t=suv] .v2,.carz[data-t=pickup] .v3{display:inline}
+.carz .cv{animation:drive .9s cubic-bezier(.2,.8,.2,1)}
+@keyframes drive{from{transform:translateX(-60px);opacity:.2}to{transform:none;opacity:1}}
+.wh{transform-box:fill-box;transform-origin:center}
+.carz .cv .wh{animation:spin .9s cubic-bezier(.2,.8,.2,1)}
+@keyframes spin{from{transform:rotate(-540deg)}to{transform:none}}
+.opt{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 4px}
+.opt button{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font-weight:600;cursor:pointer;color:var(--ink)}
+.opt button[aria-pressed=true]{border-color:var(--or);background:#FFF2EC;color:#9A3412}
+.cols{display:flex;gap:10px;flex-wrap:wrap}
+.cols button{width:44px;height:44px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1.5px var(--line);cursor:pointer}
+.cols button[aria-pressed=true]{box-shadow:0 0 0 3px var(--or)}
+input[type=range]{padding:0;border:0;min-height:44px;accent-color:var(--or);background:transparent}
+.bud{font-family:Archivo,sans-serif;font-stretch:85%;font-size:28px;font-weight:800;color:var(--n8)}
+/* suivi animé */
+.route{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:600;color:var(--ink2);margin:0 0 20px}
+.rbar{flex:1;height:6px;border-radius:6px;background:var(--soft);position:relative}
+.rbar i{position:absolute;left:0;top:0;height:100%;width:0;border-radius:6px;background:linear-gradient(90deg,var(--sea),var(--or));transition:width 2.4s cubic-bezier(.4,0,.2,1)}
+.rbar b{position:absolute;top:50%;left:0;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;background:var(--n8);display:grid;place-items:center;transition:left 2.4s cubic-bezier(.4,0,.2,1)}
+.rbar b svg{width:20px;height:20px;color:#fff}
+.ev{opacity:.35;transition:opacity .4s}
+.ev.lit{opacity:1}
+.ev.now.lit i{animation:pulseO 1.6s infinite}
+@keyframes pulseO{0%{box-shadow:0 0 0 0 rgba(240,88,43,.5)}100%{box-shadow:0 0 0 14px rgba(240,88,43,0)}}
+/* assistant de devis */
+.wz-top{display:grid;gap:10px}
+.wz-top span{font-size:14px;font-weight:700;color:var(--or)}
+.wzbar{height:6px;background:var(--soft);border-radius:6px;overflow:hidden}
+.wzbar i{display:block;height:100%;width:33%;background:var(--or);transition:width .45s}
+fieldset{border:0;padding:0;margin:0;min-width:0}
+legend{font-family:Archivo,sans-serif;font-stretch:85%;font-size:26px;font-weight:800;margin-bottom:14px;padding:0}
+.wz{display:none;gap:14px}
+.wz.on{display:grid;animation:slide .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes slide{from{opacity:0;transform:translateX(30px)}to{opacity:1;transform:none}}
+.cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cats label{margin:0;border:2px solid var(--line);border-radius:18px;padding:18px 14px;display:grid;gap:10px;justify-items:center;text-align:center;color:var(--ink);font-size:16px;cursor:pointer;transition:all .2s}
+.cats label svg{width:38px;height:38px;color:var(--sea);transition:transform .3s}
+.cats input{position:absolute;opacity:0;width:1px;min-height:1px;height:1px}
+.cats label:has(input:checked){border-color:var(--or);background:#FFF2EC}
+.cats label:has(input:checked) svg{color:var(--or);transform:scale(1.15) rotate(-6deg)}
+.cats label:has(input:focus-visible){outline:3px solid var(--or2)}
+.pv{display:none;width:72px;height:72px;border-radius:12px;object-fit:cover}
+.pv.on{display:block}
+.wznav{display:flex;gap:10px;justify-content:space-between}
+.wznav .btn{flex:1;justify-content:center}
+.g2{background:var(--soft);color:var(--ink)}
+.err{color:#B91C1C;font-size:14px;min-height:20px;margin:0}
+.chat{background:#E5DDD5;border-radius:18px;padding:16px;display:grid;gap:8px}
+.bub{background:#DCF8C6;border-radius:14px 14px 4px 14px;padding:12px 14px;justify-self:end;max-width:92%;white-space:pre-line;font-size:15px;color:#111;box-shadow:0 1px 1px rgba(0,0,0,.1)}
+.bub small{display:block;text-align:right;color:#667;font-size:12px;margin-top:4px}
+.wa-btn{background:#25D366;color:#fff}
+/* barre mobile */
+.mbar{display:none}
+@media(max-width:700px){
+ .hero .wrap{padding-top:28px}
+ .mbar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;position:fixed;left:10px;right:10px;bottom:10px;z-index:35;background:rgba(4,16,42,.96);border-radius:22px;padding:8px;box-shadow:0 14px 40px rgba(0,0,0,.4);backdrop-filter:blur(8px)}
+ .mbar a{display:grid;justify-items:center;gap:2px;min-height:54px;align-content:center;border-radius:15px;color:#fff;text-decoration:none;font-size:13px;font-weight:600}
+ .mbar a svg{width:22px;height:22px}
+ .mbar a.o{background:var(--or)}
+ .mbar a.w{background:#25D366}
+ .wa{display:none}
+ footer{padding-bottom:120px}
+ .marq span{font-size:19px}
+}
+@media(prefers-reduced-motion:reduce){.words b{animation:none;opacity:0}.words b:first-child{opacity:1}.waves,.pulse,.marq div,.bar i,.carz .cv,.carz .cv .wh,.ev.now.lit i{animation:none!important}.rv{opacity:1!important;transform:none!important}.wz.on{animation:none}.rbar i,.rbar b{transition:none}}
+</style>
+</head>
+<body>
+<div id="sp" aria-hidden="true"></div>
+
+<div class="mock">Maquette proposée à Mick Mano SARL. Les zones en pointillés orange sont à compléter avec vos vraies informations.</div>
+
+<header>
+ <div class="wrap">
+  <a class="brand" href="#top"><img src="data:image/png;base64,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" alt="Logo Mick Mano SARL"><span><b>MICK MANO SARL</b><small>Import-export Asie vers Afrique</small></span></a>
+  <nav id="nav">
+   <a href="#services">Services</a><a href="#etapes">Comment ça marche</a><a href="#vehicules">Véhicules</a><a href="#suivi">Suivi</a><a href="#apropos">À propos</a><a href="#devis">Contact</a>
+  </nav>
+  <a class="btn o" href="#devis">Demander un devis</a>
+  <button id="menu" aria-label="Ouvrir le menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+
+<section class="hero" id="top">
+ <div class="wrap">
+  <div>
+   <div class="pill"><i></i>Bénin · relais à Hong Kong</div>
+   <h1><span>Votre marchandise,</span>notre engagement.</h1>
+   <div class="rot" aria-label="Nous vous ramenons des téléphones, une voiture, un conteneur, des machines">On vous ramène <span class="words" aria-hidden="true"><b>des téléphones</b><b>une voiture</b><b>un conteneur</b><b>des machines</b></span></div>
+   <p>Dites-nous ce qu'il vous faut. Nous l'achetons pour vous, nous le contrôlons à Hong Kong et nous le livrons au Bénin.</p>
+   <div class="cta">
+    <a class="btn o" href="#devis">Demander un devis</a>
+    <a class="btn g" href="#devis"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Écrire sur WhatsApp</a>
+   </div>
+  </div>
+  <div class="scene">
+   <svg viewBox="0 0 700 700" role="img" aria-label="Porte-conteneurs en route de Hong Kong vers Cotonou">
+    <defs>
+     <radialGradient id="sea" cx="55%" cy="45%" r="70%"><stop offset="0" stop-color="#1D57A8"/><stop offset="1" stop-color="#0A2552"/></radialGradient>
+     <linearGradient id="hull" x1="0" x2="1"><stop offset="0" stop-color="#8E3B2C"/><stop offset="1" stop-color="#C25A3E"/></linearGradient>
+     <pattern id="wv" width="46" height="22" patternUnits="userSpaceOnUse"><path d="M0 11 q11.5 -8 23 0 t23 0" fill="none" stroke="#fff" stroke-opacity=".06" stroke-width="2"/></pattern>
+     <clipPath id="disc"><circle cx="350" cy="350" r="330"/></clipPath>
+    </defs>
+    <g clip-path="url(#disc)">
+     <rect width="700" height="700" fill="url(#sea)"/>
+     <rect class="waves" x="-46" width="800" height="700" fill="url(#wv)"/>
+     <!-- côtes stylisées -->
+     <path d="M520 0 C560 40 600 30 640 70 C680 110 700 90 700 90 L700 0Z" fill="#163E7E"/>
+     <path d="M0 520 C40 500 60 540 90 560 C120 585 110 640 150 700 L0 700Z" fill="#163E7E"/>
+     <path d="M70 430 C 170 300, 330 330, 420 220 S 560 90, 640 70" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3" stroke-dasharray="2 12" stroke-linecap="round"/>
+    </g>
+    <circle cx="350" cy="350" r="330" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="2"/>
+    <circle cx="350" cy="350" r="346" fill="none" stroke="#F0582B" stroke-opacity=".5" stroke-width="2" stroke-dasharray="4 10"/>
+    <!-- repères -->
+    <g transform="translate(640 70)"><circle class="pulse" r="20" fill="#F0582B" fill-opacity=".35"/><circle r="8" fill="#F0582B"/></g>
+    <g transform="translate(470 104)"><rect x="0" y="0" width="118" height="34" rx="17" fill="#fff"/><text x="59" y="22.5" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" font-weight="700" fill="#0A1630">Hong Kong</text></g>
+    <g transform="translate(70 430)"><circle class="pulse" r="20" fill="#fff" fill-opacity=".3"/><circle r="8" fill="#fff"/></g>
+    <g transform="translate(40 452)"><rect x="0" y="0" width="160" height="34" rx="17" fill="#fff"/><text x="80" y="22.5" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" font-weight="700" fill="#0A1630">Cotonou, Bénin</text></g>
+    <!-- navire vu du dessus -->
+    <g class="ship">
+     <g transform="translate(-95 -26)">
+      <path d="M8 26 Q-30 26 -60 18 M8 26 Q-30 26 -60 34" stroke="#fff" stroke-opacity=".5" stroke-width="3" fill="none"/>
+      <path d="M0 6 Q0 0 8 0 L150 0 Q190 4 205 26 Q190 48 150 52 L8 52 Q0 52 0 46Z" fill="url(#hull)"/>
+      <path d="M150 4 Q186 8 199 26 Q186 44 150 48Z" fill="#000" fill-opacity=".12"/>
+      <g>
+       <rect x="12" y="6" width="22" height="40" rx="2" fill="#F2F2F2"/>
+       <rect x="38" y="6" width="22" height="19" rx="2" fill="#F0582B"/><rect x="38" y="27" width="22" height="19" rx="2" fill="#2D7DD2"/>
+       <rect x="64" y="6" width="22" height="19" rx="2" fill="#2BB3A6"/><rect x="64" y="27" width="22" height="19" rx="2" fill="#F2B544"/>
+       <rect x="90" y="6" width="22" height="19" rx="2" fill="#2D7DD2"/><rect x="90" y="27" width="22" height="19" rx="2" fill="#E04848"/>
+       <rect x="116" y="6" width="22" height="19" rx="2" fill="#F0582B"/><rect x="116" y="27" width="22" height="19" rx="2" fill="#F2F2F2"/>
+       <path d="M12 16H34M38 16H60M64 16H86M90 16H112M116 16H138M12 36H34M38 37H60M64 37H86M90 37H112M116 37H138" stroke="#000" stroke-opacity=".12"/>
+      </g>
+     </g>
+    </g>
+   </svg>
+   <div class="track" aria-label="Exemple de suivi">
+    <em>Exemple</em>
+    <small>Envoi MM-0000</small>
+    <b>En mer vers Cotonou</b>
+    <div class="bar"><i></i></div>
+    <div class="st"><span>Hong Kong</span><span>Étape 4 sur 6</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<div class="wrap panel">
+ <div class="card">
+  <div class="tabs" role="tablist">
+   <button role="tab" aria-selected="true" data-t="p1" id="t1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></svg><span class="lg">Commander un produit</span><span class="sm">Produit</span></button>
+   <button role="tab" aria-selected="false" data-t="p2" id="t2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17H3v-5l2-5h11l4 5h1v5h-2"/><circle cx="7.5" cy="17.5" r="2.5"/><circle cx="16.5" cy="17.5" r="2.5"/></svg><span class="lg">Importer un véhicule</span><span class="sm">Véhicule</span></button>
+   <button role="tab" aria-selected="false" data-t="p3" id="t3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span class="lg">Suivre un envoi</span><span class="sm">Suivi</span></button>
+  </div>
+  <div class="pane on" id="p1">
+   <div class="row">
+    <div><label for="q1">Quel produit cherchez-vous&nbsp;?</label><input id="q1" placeholder="Ex. : machines à coudre, téléphones, carreaux"></div>
+    <div><label for="q2">Quantité</label><input id="q2" placeholder="Ex. : 50 pièces"></div>
+    <div><a class="btn o" href="#devis">Recevoir mon devis</a></div>
+   </div>
+   <p class="hint">Vous avez une photo ou un lien Alibaba&nbsp;? Ajoutez-le dans le formulaire de devis.</p>
+  </div>
+  <div class="pane" id="p2">
+   <div class="row">
+    <div><label for="v1">Marque et modèle</label><input id="v1" placeholder="Ex. : Toyota RAV4"></div>
+    <div><label for="v2">Budget</label><input id="v2" placeholder="Ex. : 8 000 000 FCFA"></div>
+    <div><a class="btn o" href="#vehicules">Lancer ma recherche</a></div>
+   </div>
+  </div>
+  <div class="pane" id="p3">
+   <div class="row">
+    <div><label for="k1">Numéro de suivi</label><input id="k1" placeholder="Ex. : MM-0000"></div>
+    <div><a class="btn l" href="#suivi">Voir où est mon envoi</a></div>
+   </div>
+  </div>
+ </div>
+</div>
+
+<div class="marq" aria-label="Exemples de marchandises importées"><div aria-hidden="true"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2ZM11 18h2"/></svg>Téléphones</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14v18H5zM5 9h14M9 6h1"/></svg>Électroménager</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17H3v-5l2-5h11l4 5h1v5h-2M7.5 15a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM16.5 15a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z"/></svg>Véhicules</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8ZM12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg>Pièces auto</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10l5 3V10l5 3V6l4-2v17"/></svg>Machines</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4zM4 9h16M4 14h16M9 4v16M14 4v16"/></svg>Textile et pagnes</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18v-6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v6M4 14h16M6 18v2M18 18v2M7 10V6h10v4"/></svg>Mobilier</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M6 21V8h12v13M9 12h2M13 12h2M9 16h2M13 16h2M10 8V4h4v4"/></svg>Matériaux de construction</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h20v12H2zM6 7v12M10 7v12M14 7v12M18 7v12"/></svg>Conteneurs complets</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2ZM11 18h2"/></svg>Téléphones</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14v18H5zM5 9h14M9 6h1"/></svg>Électroménager</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17H3v-5l2-5h11l4 5h1v5h-2M7.5 15a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM16.5 15a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z"/></svg>Véhicules</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8ZM12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg>Pièces auto</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10l5 3V10l5 3V6l4-2v17"/></svg>Machines</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4zM4 9h16M4 14h16M9 4v16M14 4v16"/></svg>Textile et pagnes</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18v-6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v6M4 14h16M6 18v2M18 18v2M7 10V6h10v4"/></svg>Mobilier</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M6 21V8h12v13M9 12h2M13 12h2M9 16h2M13 16h2M10 8V4h4v4"/></svg>Matériaux de construction</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h20v12H2zM6 7v12M10 7v12M14 7v12M18 7v12"/></svg>Conteneurs complets</span></div></div>
+
+<section class="band" id="services">
+ <div class="wrap">
+  <div class="head">
+   <h2>Tout ce qui vient d'Asie,<br>géré par une seule équipe</h2>
+   <p>Vous n'avez plus à chercher un fournisseur, un transitaire et un déclarant chacun de leur côté. Mick Mano SARL s'occupe de tout, du premier message à la livraison.</p>
+  </div>
+  <div class="svc">
+   <div class="s big">
+    <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg></div>
+    <div>
+     <h3 style="font-size:30px;margin-bottom:10px">Commande sur demande</h3>
+     <p>Vous avez vu un article sur internet, chez un ami ou au marché&nbsp;? Envoyez la photo ou le lien. Nous retrouvons le fournisseur, nous négocions le prix et nous vous l'amenons.</p>
+    </div>
+    <div class="drop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg><span>Glissez une photo ici ou collez un lien Alibaba, 1688, Taobao</span></div>
+   </div>
+   <div class="s">
+    <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></svg></div>
+    <h3>Achat et sourcing en Chine</h3>
+    <p>Recherche de fournisseurs fiables, négociation, échantillons et paiement sécurisé du fournisseur.</p>
+   </div>
+   <div class="s">
+    <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17H3v-5l2-5h11l4 5h1v5h-2"/><circle cx="7.5" cy="17.5" r="2.5"/><circle cx="16.5" cy="17.5" r="2.5"/></svg></div>
+    <h3>Import de véhicules</h3>
+    <p>Voitures, motos et engins commandés selon votre budget, expédiés et dédouanés jusqu'au Bénin.</p>
+   </div>
+   <div class="s">
+    <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20c2 1 4 1 6 0s4-1 6 0 4 1 6 0"/><path d="M4 17l-1-5h18l-2 5"/><path d="M7 12V7h4v5M13 12V5h4v7"/></svg></div>
+    <h3>Transport mer et air</h3>
+    <p>Groupage pour les petites quantités, conteneur complet pour les gros volumes, fret aérien pour l'urgent.</p>
+   </div>
+   <div class="s">
+    <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg></div>
+    <h3>Dédouanement et livraison</h3>
+    <p>Formalités au port de Cotonou, puis remise de la marchandise à votre adresse ou à notre point de retrait.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band dark" id="etapes">
+ <div class="wrap">
+  <div class="head">
+   <h2>De la Chine à votre porte,<br>en cinq étapes</h2>
+   <p>Vous savez à chaque moment où en est votre commande. Les délais exacts figurent sur votre devis, selon le produit et le mode de transport.</p>
+  </div>
+  <div class="steps" id="steps">
+   <div class="prog" aria-hidden="true"><i></i><b><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 15h18l-2.5 5h-13ZM6 14V9h5v5ZM12 14V6h5v8Z"/></svg></b></div>
+   <div class="st5"><div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></svg></div><h3>Votre demande</h3><p>Photo, lien ou description, par le site ou WhatsApp.</p></div>
+   <div class="st5"><div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></div><h3>Le devis</h3><p>Prix du produit, transport et dédouanement, tout est détaillé.</p></div>
+   <div class="st5"><div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Achat et contrôle</h3><p>Nous payons le fournisseur et vérifions la marchandise.</p><small>Relais Hong Kong</small></div>
+   <div class="st5"><div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20c2 1 4 1 6 0s4-1 6 0 4 1 6 0"/><path d="M4 17l-1-5h18l-2 5"/><path d="M12 12V4M12 4l5 4H12"/></svg></div><h3>Le transport</h3><p>Par bateau ou par avion, avec un numéro de suivi.</p></div>
+   <div class="st5"><div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5Z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg></div><h3>La livraison</h3><p>Dédouané au Bénin, remis entre vos mains.</p></div>
+  </div>
+ </div>
+</section>
+
+
+<section class="band" id="pourquoi">
+ <div class="wrap cmp" id="cmp" data-m="seul">
+  <div class="head" style="margin-bottom:10px">
+   <h2>Commander seul en Chine, ou avec Mick Mano SARL&nbsp;?</h2>
+   <div class="sw" role="group" aria-label="Comparer">
+    <button type="button" aria-pressed="true" data-m="seul">Seul</button>
+    <button type="button" aria-pressed="false" data-m="me" class="me">Avec Mick Mano SARL</button>
+   </div>
+  </div>
+  <div class="cl">
+   <div class="ci"><i><span class="n">?</span><svg class="y" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="width:22px;height:22px"><path d="m5 12 5 5 9-10"/></svg></i><div><b class="n">Trouver un fournisseur fiable</b><b class="y">Fournisseur trouvé et vérifié</b><p class="n">Des centaines d'annonces, impossible de savoir à qui faire confiance depuis le Bénin.</p><p class="y">Notre équipe sélectionne le fournisseur et négocie pour vous.</p></div></div>
+   <div class="ci"><i><span class="n">?</span><svg class="y" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="width:22px;height:22px"><path d="m5 12 5 5 9-10"/></svg></i><div><b class="n">Payer sans garantie</b><b class="y">Marchandise contrôlée</b><p class="n">Vous payez avant de voir la marchandise, et vous découvrez les défauts à l'arrivée.</p><p class="y">Le relais de Hong Kong vérifie avant le départ et vous envoie des photos.</p></div></div>
+   <div class="ci"><i><span class="n">?</span><svg class="y" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="width:22px;height:22px"><path d="m5 12 5 5 9-10"/></svg></i><div><b class="n">Gérer transport et douane</b><b class="y">Transport et douane gérés</b><p class="n">Transitaire, groupage, documents, port de Cotonou&nbsp;: tout repose sur vous.</p><p class="y">Un seul interlocuteur, du devis jusqu'à la remise au Bénin.</p></div></div>
+   <div class="ci"><i><span class="n">?</span><svg class="y" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="width:22px;height:22px"><path d="m5 12 5 5 9-10"/></svg></i><div><b class="n">Attendre sans nouvelles</b><b class="y">Suivi en ligne</b><p class="n">Vous appelez plusieurs fois par semaine pour savoir où en est votre commande.</p><p class="y">Votre numéro de suivi vous donne l'étape en cours, à toute heure.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="vehicules">
+ <div class="wrap veh">
+  <div class="carz" id="carz" data-t="suv" style="--car:#E9EEF6">
+   <svg viewBox="0 0 520 300" role="img" aria-label="Véhicule à importer, vue de profil">
+    <ellipse cx="260" cy="262" rx="220" ry="14" fill="#000" fill-opacity=".3"/>
+    <g class="cv" id="cv">
+     <g class="vt v1"><path class="body" d="M40 210 Q38 170 70 160 L140 148 L196 100 Q210 88 232 88 L360 88 Q384 88 398 104 L440 150 L478 160 Q496 166 496 190 L496 216 Q496 228 482 228 L52 228 Q40 228 40 210Z"/><path d="M206 108 Q214 100 230 100 L290 100 L290 150 L160 150Z" fill="#163E7E"/><path d="M302 100 L356 100 Q374 100 386 114 L420 150 L302 150Z" fill="#163E7E"/></g>
+     <g class="vt v2"><path class="body" d="M40 214 Q38 150 70 142 L120 132 L170 84 Q182 74 204 74 L392 74 Q414 74 424 92 L452 140 L482 148 Q498 154 498 180 L498 216 Q498 228 484 228 L52 228 Q40 228 40 214Z"/><path d="M182 88 L290 88 L290 134 L142 134Z" fill="#163E7E"/><path d="M302 88 L400 88 Q410 88 416 100 L434 134 L302 134Z" fill="#163E7E"/><rect x="180" y="66" width="220" height="8" rx="4" fill="#8A9BB8"/></g>
+     <g class="vt v3"><path class="body" d="M40 214 L40 150 Q40 140 52 140 L248 140 L248 96 Q248 80 264 80 L360 80 Q380 80 392 96 L430 140 L478 150 Q498 156 498 182 L498 216 Q498 228 484 228 L52 228 Q40 228 40 214Z"/><path d="M266 92 L350 92 Q364 92 374 104 L402 136 L266 136Z" fill="#163E7E"/><path d="M52 150 L240 150" stroke="#000" stroke-opacity=".15" stroke-width="3"/></g>
+     <path d="M40 200 L498 200 L498 216 Q498 228 484 228 L52 228 Q40 228 40 214Z" fill="#000" fill-opacity=".14"/>
+     <path d="M470 168 L494 174 L494 188 L470 186Z" fill="#F2B544"/>
+     <path d="M42 176 L60 172 L60 190 L42 192Z" fill="#E04848"/>
+     <g class="wh"><circle cx="128" cy="226" r="38" fill="#0B1A33"/><circle cx="128" cy="226" r="20" fill="#AEB9CC"/><path d="M128 206v40M108 226h40" stroke="#0B1A33" stroke-width="5"/></g>
+     <g class="wh"><circle cx="404" cy="226" r="38" fill="#0B1A33"/><circle cx="404" cy="226" r="20" fill="#AEB9CC"/><path d="M404 206v40M384 226h40" stroke="#0B1A33" stroke-width="5"/></g>
+    </g>
+   </svg>
+   <span class="tag" style="left:22px;top:20px">Achat contrôlé avant expédition</span>
+   <span class="tag" style="right:22px;bottom:20px;background:var(--or);color:#fff">Livré dédouané au Bénin</span>
+  </div>
+  <div>
+   <h2>Votre prochaine voiture, commandée selon votre budget</h2>
+   <p class="lead" style="color:var(--ink2)">Dites-nous la marque, l'année et ce que vous voulez dépenser. Nous cherchons le véhicule, nous vous envoyons les photos et l'état avant l'achat, puis nous gérons le transport et la douane.</p>
+   <div class="vform">
+    <div class="row">
+     <div><label for="c1">Marque</label><input id="c1" placeholder="Ex. : Toyota"></div>
+     <div><label for="c2">Modèle</label><input id="c2" placeholder="Ex. : Corolla"></div>
+     <div><label for="c3">Année minimum</label><select id="c3"><option>Indifférent</option><option>2015</option><option>2018</option><option>2020</option><option>2022</option></select></div>
+    </div>
+    <div style="margin-top:16px"><label>Type de véhicule</label><div class="opt" id="vtype"><button type="button" aria-pressed="false" data-t="berline">Berline</button><button type="button" aria-pressed="true" data-t="suv">SUV</button><button type="button" aria-pressed="false" data-t="pickup">Pick-up</button></div></div>
+    <div style="margin-top:12px"><label>Couleur souhaitée</label><div class="cols" id="vcol"><button type="button" aria-label="Blanc" aria-pressed="true" data-c="#E9EEF6" style="background:#E9EEF6"></button><button type="button" aria-label="Noir" aria-pressed="false" data-c="#1F2633" style="background:#1F2633"></button><button type="button" aria-label="Gris" aria-pressed="false" data-c="#8D99AE" style="background:#8D99AE"></button><button type="button" aria-label="Rouge" aria-pressed="false" data-c="#C8352E" style="background:#C8352E"></button><button type="button" aria-label="Bleu" aria-pressed="false" data-c="#2D6CDF" style="background:#2D6CDF"></button></div></div>
+    <div style="margin-top:14px"><label for="c4">Budget maximum</label><div class="bud" id="budo">8 000 000 FCFA</div><input id="c4" type="range" min="2000000" max="40000000" step="500000" value="8000000"></div>
+    <p style="margin:16px 0 0"><a class="btn o" href="#devis">Recevoir des propositions</a></p>
+   </div>
+   <div class="ph" style="margin-top:16px">À compléter&nbsp;: photos de 3 ou 4 véhicules déjà livrés à des clients, avec leur accord.</div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="background:var(--soft)" id="arrivages">
+ <div class="wrap">
+  <div class="head">
+   <h2>Arrivages disponibles</h2>
+   <p>Des produits déjà importés, prêts à être retirés. Cette vitrine se met à jour à chaque nouveau conteneur.</p>
+  </div>
+  <div class="arr">
+   <div class="p"><div class="img"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg>Photo du produit</span></div><div><b>Nom du produit</b><span>Prix et quantité disponibles à compléter</span></div></div>
+   <div class="p"><div class="img"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg>Photo du produit</span></div><div><b>Nom du produit</b><span>Prix et quantité disponibles à compléter</span></div></div>
+   <div class="p"><div class="img"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg>Photo du produit</span></div><div><b>Nom du produit</b><span>Prix et quantité disponibles à compléter</span></div></div>
+   <div class="p"><div class="img"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg>Photo du produit</span></div><div><b>Nom du produit</b><span>Prix et quantité disponibles à compléter</span></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="band dark" id="suivi">
+ <div class="wrap trk">
+  <div>
+   <h2>Où est ma marchandise&nbsp;?</h2>
+   <p class="lead">Chaque commande reçoit un numéro. Le client suit son envoi ici, à toute heure, sans avoir à vous appeler.</p>
+   <form class="tf" id="tform">
+    <label for="tn" style="position:absolute;left:-9999px">Numéro de suivi</label>
+    <input id="tn" placeholder="Votre numéro, ex. : MM-0000">
+    <button class="btn o" type="submit">Suivre</button>
+   </form>
+   <p style="font-size:14px">Démonstration&nbsp;: tapez n'importe quel numéro pour voir l'affichage.</p>
+  </div>
+  <div class="tl" aria-live="polite">
+   <header><b id="tnum">Envoi MM-0000</b><span class="badge">Exemple de suivi</span></header>
+   <div class="route"><span>Hong Kong</span><div class="rbar"><i id="rfill"></i><b id="rship"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 15h18l-2.5 5h-13ZM6 14V9h5v5ZM12 14V6h5v8Z"/></svg></b></div><span>Cotonou</span></div>
+   <div id="evs"></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="apropos">
+ <div class="wrap">
+  <h2>Un pied au Bénin, un pied à Hong Kong</h2>
+  <p class="mission" style="margin:22px 0 0">Notre mission&nbsp;: simplifier vos achats, sécuriser vos opérations et assurer votre logistique de l'Asie vers l'Afrique.</p>
+  <div class="duo">
+   <div class="city"><small>Siège</small><h3>Bénin</h3><p>Accueil des clients, devis, dédouanement et remise de la marchandise.</p><div class="ph">À compléter&nbsp;: adresse, ville et horaires d'ouverture.</div></div>
+   <div class="link"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 12 22 3l-5 18-5-7Z"/></svg></div>
+   <div class="city hk"><small>Relais stratégique</small><h3>Hong Kong</h3><p>Proche des fournisseurs&nbsp;: achat, contrôle de la marchandise et groupage avant le départ.</p><div class="ph">À compléter&nbsp;: ce que fait l'équipe sur place.</div></div>
+  </div>
+  <div class="facts">
+   <div class="ph">À compléter&nbsp;: nombre de clients servis</div>
+   <div class="ph">À compléter&nbsp;: nombre de conteneurs ou de colis livrés</div>
+   <div class="ph">À compléter&nbsp;: année de création</div>
+   <div class="ph">À compléter&nbsp;: numéro RCCM et IFU</div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="background:var(--soft)">
+ <div class="wrap two">
+  <div>
+   <h2>Ils nous ont confié leurs commandes</h2>
+   <p style="color:var(--ink2);margin-top:16px">Les vrais avis rassurent plus que tout le reste. Trois ou quatre suffisent, avec le prénom, la ville et ce qui a été commandé.</p>
+  </div>
+  <div class="rev">
+   <div class="ph"><span>Avis client à ajouter</span><b>Prénom, ville, produit commandé</b></div>
+   <div class="ph"><span>Avis client à ajouter</span><b>Prénom, ville, véhicule importé</b></div>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap two">
+  <h2>Questions fréquentes</h2>
+  <div>
+   <details open><summary>Quels produits pouvez-vous faire venir&nbsp;?</summary><p>Presque tout ce qui se fabrique en Asie&nbsp;: électronique, électroménager, matériel professionnel, textile, pièces auto, véhicules. Nous vous disons dès le devis si un produit est interdit ou soumis à une autorisation au Bénin.</p></details>
+   <details><summary>Combien de temps faut-il pour recevoir ma commande&nbsp;?</summary><p>Cela dépend du fournisseur et du transport choisi, bateau ou avion. Le délai prévu est écrit sur votre devis avant que vous ne payiez.</p></details>
+   <details><summary>Comment se passe le paiement&nbsp;?</summary><p class="ph" style="margin-bottom:14px">À compléter par Mick Mano SARL&nbsp;: acompte, moyens de paiement acceptés (Mobile Money, virement, espèces).</p></details>
+   <details><summary>Puis-je commander une petite quantité&nbsp;?</summary><p>Oui. Les petites commandes voyagent en groupage avec celles d'autres clients, ce qui réduit le coût du transport.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="band dark" id="devis">
+ <div class="wrap quote">
+  <div>
+   <h2>Votre devis en trois étapes</h2>
+   <p class="lead">Choisissez, décrivez, envoyez. Votre demande arrive sur WhatsApp et vous recevez un devis détaillé, sans engagement.</p>
+   <div class="contact">
+    <div><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp&nbsp;: numéro à compléter</span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><span>E-mail professionnel à créer avec votre nom de domaine</span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Adresse au Bénin à compléter</span></div>
+   </div>
+  </div>
+  <form class="qf" id="qform" novalidate>
+   <div class="wz-top"><span id="wzlab" aria-live="polite">Étape 1 sur 3</span><div class="wzbar"><i id="wzfill"></i></div></div>
+   <fieldset class="wz on" data-s="1"><legend>Que voulez-vous faire venir&nbsp;?</legend>
+    <div class="cats">
+     <label><input type="radio" name="k" id="r1" value="Un produit" checked><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4ZM3 6h18M16 10a4 4 0 0 1-8 0"/></svg>Un produit</label>
+     <label><input type="radio" name="k" id="r2" value="Un véhicule"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17H3v-5l2-5h11l4 5h1v5h-2M7.5 15a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM16.5 15a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z"/></svg>Un véhicule</label>
+     <label><input type="radio" name="k" id="r3" value="Un conteneur"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h20v12H2zM6 7v12M10 7v12M14 7v12M18 7v12"/></svg>Un conteneur</label>
+     <label><input type="radio" name="k" id="r4" value="Autre chose"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>Autre chose</label>
+    </div>
+   </fieldset>
+   <fieldset class="wz" data-s="2"><legend>Décrivez votre besoin</legend>
+    <div><label for="f5">Ce que vous cherchez</label><textarea id="f5" placeholder="Produit, couleur, modèle, lien du fournisseur si vous l'avez"></textarea></div>
+    <div class="row"><div><label for="f7">Quantité</label><input id="f7" placeholder="Ex. : 20 pièces"></div><div><label for="f4">Budget approximatif</label><input id="f4" placeholder="Facultatif"></div></div>
+    <div class="file"><img class="pv" id="pv" alt="Aperçu de la photo"><div><label for="f6" style="margin:0 0 4px">Ajouter une photo</label><input id="f6" type="file" accept="image/*"></div></div>
+   </fieldset>
+   <fieldset class="wz" data-s="3"><legend>Comment vous joindre&nbsp;?</legend>
+    <div class="row"><div><label for="f1">Nom complet</label><input id="f1" autocomplete="name"></div><div><label for="f2">Numéro WhatsApp</label><input id="f2" type="tel" autocomplete="tel" placeholder="+229"></div></div>
+    <div><label for="f3">Ville</label><input id="f3" placeholder="Ex. : Cotonou, Parakou"></div>
+   </fieldset>
+   <div class="wz" data-s="4">
+    <h3 style="font-size:26px">Votre demande est prête</h3>
+    <div class="chat"><div class="bub" id="bub"></div></div>
+    <a class="btn wa-btn" href="#devis" style="justify-content:center">Envoyer sur WhatsApp</a>
+    <p class="hint" style="margin:0">Maquette&nbsp;: dans le site final, ce bouton ouvre WhatsApp vers le numéro de Mick Mano SARL avec ce message déjà écrit.</p>
+   </div>
+   <p class="err" id="err" aria-live="polite"></p>
+   <div class="wznav"><button type="button" class="btn g2" id="prev" hidden>Retour</button><button type="button" class="btn o" id="next">Continuer</button></div>
+  </form>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <a class="brand" href="#top"><img src="data:image/png;base64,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" alt=""><span><b>MICK MANO SARL</b><small>Votre marchandise, notre engagement.</small></span></a>
+  <span>Import-export · Bénin et Hong Kong · © Mick Mano SARL</span>
+ </div>
+</footer>
+
+<div class="mbar" role="navigation" aria-label="Actions rapides">
+ <a class="o" href="#devis"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8ZM14 2v6h6M8 13h8M8 17h5"/></svg>Devis</a>
+ <a href="#suivi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>Suivi</a>
+ <a class="w" href="#devis"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>WhatsApp</a>
+</div>
+<a class="wa" href="#devis" aria-label="Écrire sur WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const menu=$('menu'),nav=$('nav');
+menu.addEventListener('click',()=>{const o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o)});
+nav.addEventListener('click',e=>{if(e.target.tagName==='A'){nav.classList.remove('open');menu.setAttribute('aria-expanded',false)}});
+const tabs=[...document.querySelectorAll('[role=tab]')];
+tabs.forEach(b=>b.addEventListener('click',()=>{tabs.forEach(x=>{x.setAttribute('aria-selected',x===b);$(x.dataset.t).classList.toggle('on',x===b)})}));
+/* défilement : barre de progression, en-tête, étapes */
+const hd=document.querySelector('header'),sp=$('sp'),stepsEl=$('steps'),st5=[...document.querySelectorAll('.st5')];
+const onScroll=()=>{
+ const h=document.documentElement,max=h.scrollHeight-innerHeight;
+ sp.style.width=(max>0?scrollY/max*100:0)+'%';
+ hd.classList.toggle('sc',scrollY>30);
+ const r=stepsEl.getBoundingClientRect();
+ let p=(innerHeight*0.75-r.top)/(r.height||1);p=Math.max(0,Math.min(1,p));
+ stepsEl.style.setProperty('--p',p.toFixed(3));
+ st5.forEach((e,i)=>e.classList.toggle('on',p>=i/(st5.length-1)-0.02));
+};
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
+/* apparition au défilement */
+if('IntersectionObserver' in window&&!RM){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+ document.querySelectorAll('.head,.s,.st5,.ci,.carz,.vform,.p,.city,.facts .ph,.rev .ph,details,.tl,.qf,.mission').forEach((el,i)=>{
+  const r=el.getBoundingClientRect();
+  if(r.top>innerHeight){el.classList.add('rv');el.style.transitionDelay=(i%4*80)+'ms';io.observe(el)}
+ });
+}
+/* comparatif */
+const cmp=$('cmp'),swb=[...cmp.querySelectorAll('.sw button')];
+swb.forEach(b=>b.addEventListener('click',()=>{cmp.dataset.m=b.dataset.m;swb.forEach(x=>x.setAttribute('aria-pressed',x===b))}));
+/* voiture */
+const carz=$('carz'),cv=$('cv');
+const replay=()=>{if(RM)return;cv.classList.remove('cv');void cv.getBoundingClientRect();cv.classList.add('cv')};
+const pick=(box,fn)=>{const bs=[...box.querySelectorAll('button')];bs.forEach(b=>b.addEventListener('click',()=>{bs.forEach(x=>x.setAttribute('aria-pressed',x===b));fn(b);replay()}))};
+pick($('vtype'),b=>{carz.dataset.t=b.dataset.t});
+pick($('vcol'),b=>{carz.style.setProperty('--car',b.dataset.c)});
+const fmt=n=>Number(n).toLocaleString('fr-FR').replace(/\u202f|\u00a0/g,' ');
+const bud=$('c4'),budo=$('budo');const sb=()=>{budo.textContent=fmt(bud.value)+' FCFA'};bud.addEventListener('input',sb);sb();
+/* suivi */
+const chk='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>';
+const steps=[
+ ['Commande confirmée','Devis accepté et acompte reçu','ok'],
+ ['Achat chez le fournisseur','Marchandise payée et préparée en Chine','ok'],
+ ['Contrôle au relais de Hong Kong','Quantité et état vérifiés, photos envoyées au client','ok'],
+ ['En mer vers Cotonou','Conteneur embarqué, arrivée prévue indiquée ici','now'],
+ ['Dédouanement au Bénin','Formalités au port de Cotonou','todo'],
+ ['Prêt à être retiré ou livré','Le client est prévenu sur WhatsApp','todo']];
+$('evs').innerHTML=steps.map(([t,d,k])=>`<div class="ev ${k}"><i>${k==='ok'?chk:''}</i><b>${t}</b><span>${d}</span></div>`).join('');
+const evs=[...document.querySelectorAll('.ev')],rf=$('rfill'),rs=$('rship');let timers=[];
+const play=()=>{timers.forEach(clearTimeout);timers=[];evs.forEach(e=>e.classList.remove('lit'));rf.style.width='0';rs.style.left='0';
+ if(RM){evs.forEach((e,i)=>i<4&&e.classList.add('lit'));rf.style.width='62%';rs.style.left='62%';return}
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{rf.style.width='62%';rs.style.left='62%'}));
+ evs.forEach((e,i)=>{if(i<4)timers.push(setTimeout(()=>e.classList.add('lit'),300+i*550))});};
+if('IntersectionObserver' in window){const tio=new IntersectionObserver(es=>{if(es[0].isIntersecting){play();tio.disconnect()}},{threshold:.4});tio.observe(document.querySelector('.tl'))}else play();
+$('tform').addEventListener('submit',e=>{e.preventDefault();const v=$('tn').value.trim();$('tnum').textContent='Envoi '+(v||'MM-0000');play()});
+/* assistant de devis */
+let cur=1;const wz=[...document.querySelectorAll('.wz')],nx=$('next'),pr=$('prev'),err=$('err');
+const show=n=>{cur=n;wz.forEach(w=>w.classList.toggle('on',+w.dataset.s===n));$('wzfill').style.width=Math.min(n,3)/3*100+'%';$('wzlab').textContent=n<4?`Étape ${n} sur 3`:'Demande prête';pr.hidden=n===1;nx.hidden=n===4;nx.textContent=n===3?'Voir ma demande':'Continuer';err.textContent=''};
+const build=()=>{const k=document.querySelector('input[name=k]:checked')?.value||'';const L=[`Bonjour Mick Mano SARL,`,`Demande : ${k}`];
+ const d=$('f5').value.trim(),q=$('f7').value.trim(),b=$('f4').value.trim();if(d)L.push(d);if(q)L.push('Quantité : '+q);if(b)L.push('Budget : '+b);if($('f6').files?.[0])L.push('Photo jointe');
+ L.push(`${$('f1').value.trim()}, ${$('f3').value.trim()||'ville non précisée'}`);$('bub').textContent=L.join('\n');const sm=document.createElement('small');sm.textContent='maintenant';$('bub').append(sm)};
+nx.addEventListener('click',()=>{if(cur===2&&!$('f5').value.trim()){err.textContent='Décrivez en quelques mots ce que vous cherchez.';return}
+ if(cur===3&&(!$('f1').value.trim()||!$('f2').value.trim())){err.textContent='Indiquez votre nom et votre numéro WhatsApp.';return}
+ if(cur===3)build();show(cur+1)});
+pr.addEventListener('click',()=>show(Math.max(1,cur-1)));
+$('f6').addEventListener('change',e=>{const f=e.target.files?.[0],pv=$('pv');if(!f){pv.classList.remove('on');return}const r=new FileReader();r.onload=()=>{pv.src=r.result;pv.classList.add('on')};r.readAsDataURL(f)});
+$('qform').addEventListener('submit',e=>e.preventDefault());
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
